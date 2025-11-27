@@ -1,0 +1,5 @@
+{
+  "name": "LawDoc GenAI",
+  "description": "An intelligent legal document generator that automates the creation of Investigation Orders and Commitment Letters using Gemini for smart data extraction and batch processing.",
+  "requestFramePermissions": []
+}
